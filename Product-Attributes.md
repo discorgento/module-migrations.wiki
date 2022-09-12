@@ -1,5 +1,4 @@
-Allows managing the eav attributes related to products.
-Import it as follows:
+Allows managing the eav attributes related to products. Import it as follows:
 ```php
 private Migration\Facade\ProductAttribute $productAttribute;
 
@@ -12,42 +11,22 @@ public function __construct(
 }
 ```
 
-## `create($code, $data)`
-Create a new attribute. Eg.:
+## Inherit Methods
+The same as [Category Attributes](https://github.com/discorgento/module-migrations/wiki/Category-Attributes) applies here, alongside the product exclusive ones listed below.
+
+## `createDropdown($code, $label, $values, $config = [])`
+Create a new dropdown attribute. Eg.:
 ```php
-$this->productAttribute->create('origin_postcode', [
-    'global' => $this->productAttribute::SCOPE_GLOBAL,
-    'comparable' => false,
-    'filterable' => false,
-    'group' => 'General',
-    'input' => 'text',
-    'is_filterable_in_grid' => true,
-    'is_used_in_grid' => false,
-    'is_visible_in_grid' => false,
-    'required' => false,
-    'searchable' => false,
-    'type' => 'varchar',
-    'unique' => false,
-    'used_in_product_listing' => false,
-    'user_defined' => false,
-    'visible_on_front' => false,
-    'visible' => true,
-]);
+$this->productAttribute->createDropdown('sizes', "Clothes Size", ['P', 'M', 'G']);
 ```
 
-## `update($code, $data)`
-Well, it's pretty much what the name implies. Eg.:
+## `assignToAttributeSet($code, $options = [])`
+Well, it's pretty much what the name implies. Assign to default if no option is supplied.
+Eg.:
 ```php
-$this->productAttribute->create('origin_postcode', [
-    'is_used_in_grid' => true,
-]);
-```
-
-## `massUpdate($entityIds, $data)`
-Mass update given products. Updates the entity attribute values, not the attribute itself as in previous examples. Eg.:
-```php
-$productIds = [1, 2, 3];
-$this->productAttribute->massUpdate($productIds, [
-    'price' => 799.9,
+$this->productAttribute->assignToAttributeSet('my_new_attribute', [
+    'attribute_set_id' => 1,
+    'group_id' => 'General',
+    'sort_order' => 30,
 ]);
 ```
