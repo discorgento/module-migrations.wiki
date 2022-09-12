@@ -15,7 +15,7 @@ public function __construct(
 ## `create($code, $data)`
 Create a new attribute. Eg.:
 ```php
-$this->productAttribute->create('origin_postcode', [
+$this->categoryAttribute->create('origin_postcode', [
     'global' => $this->productAttribute::SCOPE_GLOBAL,
     'comparable' => false,
     'filterable' => false,
@@ -38,7 +38,7 @@ $this->productAttribute->create('origin_postcode', [
 ## `update($code, $data)`
 Well, it's pretty much what the name implies. Eg.:
 ```php
-$this->productAttribute->create('origin_postcode', [
+$this->categoryAttribute->create('origin_postcode', [
     'is_used_in_grid' => true,
 ]);
 ```
