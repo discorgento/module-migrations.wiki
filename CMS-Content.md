@@ -17,7 +17,7 @@ public function __construct(
 Their share exactly the same methods, as described below:
 
 ## `create($identifier, $data, $storeId = null)`
-Create a new entry on the database for given content. Ex.:
+Create a new entry on the database for the given content. Ex.:
 ```php
 $this->cmsPage->create('my-new-page', [
     'title' => 'Lorem Ipsum',
@@ -45,7 +45,7 @@ $this->cmsBlock->delete('winter-offers-2022');
 ```
 
 ## `exists($identifier, $storeId = null)`
-Check if a page/block with given identifier already exists on the database. Useful for some situations where you just to create a content if it don't exists yet.
+Check if a page/block with the given identifier already exists on the database. Useful for some situations where you just to create content if it doesn't exist yet.
 ```php
 if (!$this->cmsBlock->exists('winter-offers-2023')) {
     $this->cmsBlock->create('winter-offers-2023', [...$data]);
@@ -53,7 +53,23 @@ if (!$this->cmsBlock->exists('winter-offers-2023')) {
 ```
 
 ## `findId($identifier, $storeId = null)`
-Converts any given identifier to its respective id. Useful for creating pages with new blocks simultaneously:
+Converts any given identifier to its respective id. Useful for handling pages that do refer to an existing block:
 ```php
+$faqBlockId = $this->cmsBlock->findId('faq-common');
 
+$this->cmsPage->update('about', [
+    'content' => <<<HTML
+        <p>The content below comes from the cms block above:</p>
+        <div data-content-type="block" data-appearance="default" data-element="main">
+            {{widget
+                type="Magento\Cms\Block\Widget\Block"
+                template="widget/static_block/default.phtml"
+                block_id="$faqBlockId"
+                type_name="CMS Static Block"
+            }}
+        </div>
+    HTML,
+]);
 ```
+
+> 💡 **Tip**: use the page builder normally and copy the "content" field directly from your database to fill the html 'content'.
