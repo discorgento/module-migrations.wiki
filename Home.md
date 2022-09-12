@@ -3,8 +3,8 @@ Here you can take a look at all of the features available ;)
 
 **Summary**
  - Facades
-   - [Fac- what?](https://refactoring.guru/design-patterns/facade)
+   - [Faca- what?](https://refactoring.guru/design-patterns/facade)
    - [Cms Content](https://github.com/discorgento/module-migrations/wiki/Cms-Content)
-   - Admin Config
+   - [Admin Config](https://github.com/discorgento/module-migrations/wiki/Admin-Config)
    - Product Attributes
    - Category Attributes
