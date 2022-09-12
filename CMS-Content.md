@@ -9,6 +9,7 @@ public function __construct(
     Migration\Facade\CmsBlock $cmsBlock,
     Migration\Facade\CmsPage $cmsPage
 ) {
+    parent::__construct($context);
     $this->cmsBlock = $cmsBlock;
     $this->cmsPage = $cmsPage;
 }
