@@ -12,7 +12,7 @@ public function __construct(
 ```
 
 ## Inherit Methods
-> 💡 **Tip:** The same as [Category Attributes](https://github.com/discorgento/module-migrations/wiki/Category-Attributes) applies here, alongside the product exclusive ones listed below.
+> 💡 **Tip:** The same as [Category Attributes](https://github.com/discorgento/module-migrations/wiki/Category-Attributes#createcode-data) applies here, alongside the product exclusive ones listed below.
 
 ## `createDropdown($code, $label, $values, $config = [])`
 Create a new dropdown attribute. Eg.:
