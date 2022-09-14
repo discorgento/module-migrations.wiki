@@ -21,7 +21,7 @@ $this->productAttribute->createDropdown('sizes', "Clothes Size", ['P', 'M', 'G']
 ```
 
 ## `assignToAttributeSet($code, $options = [])`
-Simulates the process of naviting to attribute set in admin and assigning an attribute there.
+Simulates the process of navigating to "Stores->Attribute Set" and assigning an attribute there.
 Eg.:
 ```php
 $this->productAttribute->assignToAttributeSet('my_new_attribute', [
