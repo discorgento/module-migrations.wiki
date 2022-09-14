@@ -21,12 +21,12 @@ $this->productAttribute->createDropdown('sizes', "Clothes Size", ['P', 'M', 'G']
 ```
 
 ## `assignToAttributeSet($code, $options = [])`
-Well, it's pretty much what the name implies. Assign to default if no option is supplied.
+Simulates the process of naviting to attribute set in admin and assigning an attribute there.
 Eg.:
 ```php
 $this->productAttribute->assignToAttributeSet('my_new_attribute', [
-    'attribute_set_id' => 1,
-    'group_id' => 'General',
-    'sort_order' => 30,
+    'attribute_set_id' => 11, // check this in eav_attribute_group table
+    'group_id' => 41, // also check eav_attribute_group table
+    'sort_order' => 20, // check eav_attribute table, take a look at the sort_order of the attribute before yours and increment it a bit
 ]);
 ```
