@@ -18,7 +18,7 @@ Create a new attribute. Eg.:
 // we suggest checking the available fields here: https://mage2gen.com/?main_version=4
 $this->categoryAttribute->create('bottom_description', [
     'type' => 'text',
-    'label' => 'bottom_description',
+    'label' => 'Description (Bottom)',
     'input' => 'textarea',
     'sort_order' => 50,
     'source' => '',
