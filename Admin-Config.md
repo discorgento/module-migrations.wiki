@@ -24,7 +24,7 @@ Overrides existing entry, or create a new one if needed.
 $this->adminConfig->set('payment/creditcard/identifier', 'My Store');
 ```
 
-## `reset($path, $scope = ScopeConfig::SCOPE_TYPE_DEFAULT, $scopeId = 0)`
+## `restore($path, $scope = ScopeConfig::SCOPE_TYPE_DEFAULT, $scopeId = 0)`
 Equivalent to checking the "restore" checkbox on admin. Force the setting to fallback to its default (defined on some config.xml):
 ```php
 $this->adminConfig->reset('shipping/carrier/show_foo_in_checkout');
