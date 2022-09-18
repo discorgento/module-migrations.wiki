@@ -24,9 +24,11 @@ $this->productAttribute->createDropdown('sizes', "Clothes Size", ['P', 'M', 'G']
 Simulates the process of navigating to "Stores->Attribute Set" and assigning an attribute there.
 Eg.:
 ```php
-$this->productAttribute->assignToAttributeSet('my_new_attribute', [
-    'attribute_set_id' => 11, // check eav_attribute_set table
-    'group_id' => 41, // check eav_attribute_group table
-    'sort_order' => 20, // check eav_attribute table, take a look at the sort_order of the attribute before yours and increment it a bit
-]);
+// Assign to "Marketplace" attribute set, into the "Shipping Quote" group, after the "fragile" attribute
+$this->productAttribute->assignToAttributeSet(
+    'use_external_shipping', // attribute code to assign
+    'Marketplace', // (optional) attribute set, fallback to "Default"
+    'Shipping Quote', // (optional) group name, fallback to the default one, usually "General"
+    'fragile' // (optional) put our attribute after this one
+);
 ```
