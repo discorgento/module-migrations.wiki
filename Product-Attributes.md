@@ -32,3 +32,13 @@ $this->productAttribute->assignToAttributeSet(
     'fragile' // (optional) put our attribute after this one
 );
 ```
+
+## `unassignFromAttributeSet($attributeCode, $attributeSetId = null)`
+Pretty much what the name implies.
+```php
+// Assign to "Marketplace" attribute set, into the "Shipping Quote" group, after the "fragile" attribute
+$this->productAttribute->unassignFromAttributeSet(
+    'use_external_shipping', // attribute code to assign
+    'Marketplace', // (optional) attribute set, fallback to "Default"
+);
+```
