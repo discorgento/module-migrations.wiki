@@ -26,10 +26,10 @@ Eg.:
 ```php
 // Assign to "Marketplace" attribute set, into the "Shipping Quote" group, after the "fragile" attribute
 $this->productAttribute->assignToAttributeSet(
-    'use_external_shipping', // attribute code to assign
-    'Marketplace', // (optional) attribute set, fallback to "Default"
-    'Shipping Quote', // (optional) group name, fallback to the default one, usually "General"
-    'fragile' // (optional) put your attribute after this one
+    'size', // attribute code to assign
+    'Clothes', // (optional) attribute set, fallback to "Default"
+    'Tech Specs', // (optional) group name, fallback to the default one, usually "General"
+    'gender' // (optional) put your attribute after this one
 );
 ```
 
@@ -38,7 +38,7 @@ Pretty much what the name implies.
 ```php
 // Assign to "Marketplace" attribute set, into the "Shipping Quote" group, after the "fragile" attribute
 $this->productAttribute->unassignFromAttributeSet(
-    'use_external_shipping', // attribute code to assign
-    'Marketplace', // (optional) attribute set, fallback to "Default"
+    'size', // attribute code to assign
+    'Clothes', // (optional) attribute set, fallback to "Default"
 );
 ```
