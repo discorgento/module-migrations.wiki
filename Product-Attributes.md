@@ -29,7 +29,7 @@ $this->productAttribute->assignToAttributeSet(
     'use_external_shipping', // attribute code to assign
     'Marketplace', // (optional) attribute set, fallback to "Default"
     'Shipping Quote', // (optional) group name, fallback to the default one, usually "General"
-    'fragile' // (optional) put our attribute after this one
+    'fragile' // (optional) put your attribute after this one
 );
 ```
 
