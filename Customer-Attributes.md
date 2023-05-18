@@ -9,5 +9,6 @@ public function __construct(
 }
 ```
 
-## Common
-All eav attributes capabilities: https://github.com/discorgento/module-migrations/wiki/Eav-Attributes
+## Inherit Methods
+> 💡 **Tip:** all eav attribute capabilities are available for this entity:  
+https://github.com/discorgento/module-migrations/wiki/Eav-Attributes
