@@ -11,8 +11,8 @@ public function __construct(
     $this->categoryAttribute = $categoryAttribute;
 }
 ```
-## Common
-All eav attributes capabilities: https://github.com/discorgento/module-migrations/wiki/Eav-Attributes, plus the specific ones described below.
+## Inherit Methods
+> 💡 **Tip:** all eav attribute capabilities are available for this entity: https://github.com/discorgento/module-migrations/wiki/Eav-Attributes
 
 ## `massUpdate($entityIds, $data)`
 Mass update given categories. Notice that this updates given entity attribute values, not the attribute itself as in previous examples. Eg.:
