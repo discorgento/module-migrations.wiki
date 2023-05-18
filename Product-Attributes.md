@@ -12,7 +12,8 @@ public function __construct(
 ```
 
 ## Inherit Methods
-> 💡 **Tip:** The same as [Category Attributes](https://github.com/discorgento/module-migrations/wiki/Category-Attributes#createcode-data) applies here, alongside the product exclusive ones listed below.
+> 💡 **Tip:** all eav attribute capabilities are available for this entity:  
+https://github.com/discorgento/module-migrations/wiki/Eav-Attributes
 
 ## `createDropdown($code, $label, $values, $config = [])`
 Create a new dropdown attribute. Eg.:
