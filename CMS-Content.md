@@ -39,6 +39,17 @@ $this->cmsBlock->update('footer', [
 ]);
 ```
 
+## `createOrUpdate($identifier, $data, $storeId = null)`
+If a content with the given identifier already exists, update it with the provided data. Otherwise, create it. Eg.:
+```php
+$this->cmsPage->createOrUpdate('my-page', [
+    'title' => 'Lorem Ipsum',
+    'content' => <<<HTML
+        <span>Hello World!</span>
+    HTML,
+]);
+```
+
 ## `delete($identifier, $storeId = null)`
 Literally what the name implies, optionally restricting the scope to a single store.
 ```php
