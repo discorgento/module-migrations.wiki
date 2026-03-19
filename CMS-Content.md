@@ -7,7 +7,7 @@ private Migration\Facade\CmsPage $cmsPage;
 public function __construct(
     Migration\Context $context,
     Migration\Facade\CmsBlock $cmsBlock,
-    Migration\Facade\CmsPage $cmsPage
+    Migration\Facade\CmsPage $cmsPage,
 ) {
     parent::__construct($context);
     $this->cmsBlock = $cmsBlock;
@@ -15,7 +15,7 @@ public function __construct(
 }
 ```
 
-Their share exactly the same methods, as described below:
+They share the same methods, as described below:
 
 ## `create($identifier, $data, $storeId = null)`
 Create a new entry on the database for the given content. Ex.:
@@ -28,8 +28,11 @@ $this->cmsPage->create('my-new-page', [
 ]);
 ```
 
+## `createIfNotExists($identifier, $data, $storeId = null)`
+Similar to `create()`, but will skip the content creation if it already exists (instead of throwing an exception).
+
 ## `update($identifier, $data, $storeId = null)`
-Update the content of existing cms content.
+Update the content of the existing cms content.
 ```php
 $this->cmsBlock->update('footer', [
     'title' => 'Lorem Ipsum',
