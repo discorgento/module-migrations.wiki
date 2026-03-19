@@ -31,6 +31,9 @@ $this->productAttribute->create('origin_postcode', [
 ]);
 ```
 
+## `updateIfExists($code, $data)`
+Similar to `update()`, but will ignore/skip the data changes if the attribute doesn't exist (instead of throwing an exception).
+
 ## `exists($code)`
 Check if an attribute with the given code already exists for the entity:
 ```php
