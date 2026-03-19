@@ -42,6 +42,9 @@ $this->cmsBlock->update('footer', [
 ]);
 ```
 
+## `updateIfExists($identifier, $data, $storeId = null)`
+Similar to `update()`, but will ignore/skip the data changes if the content doesn't exist (instead of throwing an exception).
+
 ## `createOrUpdate($identifier, $data, $storeId = null)`
 If a content with the given identifier already exists, update it with the provided data. Otherwise, create it. Eg.:
 ```php
