@@ -20,8 +20,11 @@ $this->categoryAttribute->create('bottom_description', [
 ]);
 ```
 
+## `createIfNotExists($code, $data)`
+Similar to `create()`, but will ignore the attribute creation if it already exists (instead of throwing an exception).
+
 ## `update($code, $data)`
-Updates an existent eav attribute of the entity:
+Updates an existing eav attribute of the entity:
 ```php
 $this->productAttribute->create('origin_postcode', [
     'required' => true,
@@ -29,7 +32,7 @@ $this->productAttribute->create('origin_postcode', [
 ```
 
 ## `exists($code)`
-Check if an attribute with given code already exists for the entity:
+Check if an attribute with the given code already exists for the entity:
 ```php
 $this->customerAttribute->exists('is_vip');
 ```
