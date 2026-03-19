@@ -21,7 +21,7 @@ $this->categoryAttribute->create('bottom_description', [
 ```
 
 ## `createIfNotExists($code, $data)`
-Similar to `create()`, but will ignore the attribute creation if it already exists (instead of throwing an exception).
+Similar to `create()`, but will skip the attribute creation if it already exists (instead of throwing an exception).
 
 ## `update($code, $data)`
 Updates an existing eav attribute of the entity:
